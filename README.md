@@ -4,7 +4,13 @@ An Agent Skills-format skill for human–agent collaboration in project discover
 
 ## Install and activate
 
-Copy the entire [`critical-thinking`](critical-thinking/) directory into a skill directory recognized by your agent (for example, `.agents/skills/` where supported). Follow your host's installation and activation instructions. Read [`SKILL.md`](critical-thinking/SKILL.md) directly if your host does not support skill discovery. Explicitly request `critical-thinking` when reviewing a consequential decision. For continuous coverage, add the following to your project-level instructions:
+Run this command from your project directory.
+
+```bash
+npx skills add Xaffle/critical-thinking-skill --skill critical-thinking
+```
+
+Select your agent when prompted. Explicitly request `critical-thinking` when reviewing a consequential decision. For continuous coverage, add the following to your project-level instructions:
 
 > Apply the critical-thinking skill when framing problems, making consequential decisions, encountering conflicting evidence, or claiming completion. Use risk-proportionate depth; do not invent evidence or block routine reversible work.
 
@@ -28,6 +34,6 @@ Or: “Apply critical-thinking to the current diff. Check whether implementation
 
 The skill combines cognitive ownership, hypothesis-driven investigation, source-grounded reasoning, proportional skepticism, design-to-implementation traceability, and bounded verification. It does not guarantee truth, replace domain expertise, or authorize actions outside the user's request.
 
-The motivating essay is Addy Osmani, [Critical thinking when agents do the work](https://haowenji.com/articles/x-2116367635365695488). Its emphasis on deliberate thinking, avoiding cognitive surrender, and making verification meaningful motivates this skill. The protocol, state model, engineering gates, templates, and evaluations are original design extensions, not claims that the essay prescribes these exact mechanisms.
+The motivating essay is Addy Osmani, [Critical thinking when agents do the work](https://threadnavigator.com/thread/2117512471930167377/). Its emphasis on deliberate thinking, avoiding cognitive surrender, and making verification meaningful motivates this skill. The protocol, state model, engineering gates, templates, and evaluations are original design extensions, not claims that the essay prescribes these exact mechanisms.
 
 Skill packaging follows the [Agent Skills open format](https://agentskills.io/specification). Host-specific behavior and efficacy remain to be tested. See [`evals/README.md`](critical-thinking/evals/README.md) for the test plan.
